@@ -1,0 +1,19 @@
+Değişken,Açıklama,Tür,Birim / kategoriler,Rol,Eğitimde eksik (%),Benzersiz değer
+runtime,Süre; 0 eksik sayıldı,sayısal,dakika,öznitelik,1.5,326
+adult,Yetişkin içeriği,kategorik,0 / 1,öznitelik,0.0,2
+budget,Bütçe; 1000 USD altı eksik sayıldı,sayısal,USD,öznitelik,82.03,1813
+original_language,Orijinal dil,kategorik,ISO 639-1,öznitelik,0.0,105
+genres,Türler,çok etiketli,en sık 20,öznitelik,1.18,5558
+production_companies,Yapım şirketleri,çok etiketli,en sık 20,öznitelik,12.3,39292
+production_countries,Yapım ülkeleri,çok etiketli,en sık 15,öznitelik,4.62,3174
+spoken_languages,Konuşulan diller,çok etiketli,en sık 15,öznitelik,2.23,2789
+release_year,Vizyon yılı,sayısal,yıl,öznitelik,0.05,143
+release_month,Vizyon ayı,sayısal,1-12,öznitelik,0.05,12
+title_len,Film adının uzunluğu,sayısal,karakter,öznitelik,0.0,99
+original_title_len,Orijinal adın uzunluğu,sayısal,karakter,öznitelik,0.0,96
+overview_word_count,Özetin uzunluğu,sayısal,kelime,öznitelik,0.0,186
+tagline_len,Sloganın uzunluğu,sayısal,karakter,öznitelik,0.0,220
+has_tagline,Slogan var mı,kategorik,0 / 1,öznitelik,0.0,2
+has_homepage,İnternet sitesi var mı,kategorik,0 / 1,öznitelik,0.0,2
+keyword_count,Anahtar kelime sayısı,sayısal,adet,öznitelik,0.0,53
+is_successful,"Ortalama puan ≥ 7,0",kategorik,0 / 1,hedef,0.0,2

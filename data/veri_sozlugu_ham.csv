@@ -1,0 +1,25 @@
+Değişken,Açıklama,Tür,Birim / kategoriler,Rol,Eksik (%),Sıfır (%)
+id,TMDB film numarası,kimlik,-,kimlik (tekrar kontrolünde kullanıldı),0.0,-
+title,Filmin adı,metin,-,öznitelik kaynağı: title_len,0.0,-
+vote_average,Ortalama kullanıcı puanı,sayısal,0-10 puan,HEDEF kaynağı; öznitelik olarak dışarıda (sızıntı),0.0,-
+vote_count,Oy sayısı,sayısal,adet,filtre; öznitelik olarak dışarıda (sızıntı),0.0,-
+status,Yapım durumu,kategorik,"Released, Rumored, ...",filtre; sonra sabit olduğu için dışarıda,0.0,-
+release_date,Vizyon tarihi,tarih,YYYY-AA-GG,"öznitelik kaynağı: release_year, release_month",24.57,-
+revenue,Gişe hasılatı,sayısal,USD,"dışarıda (vizyon sonrası, sızıntı)",0.0,98.33
+runtime,Film süresi,sayısal,dakika,öznitelik,0.0,32.3
+adult,Yetişkin içeriği,kategorik,True / False,öznitelik,0.0,-
+backdrop_path,Arka plan görseli yolu,metin,-,dışarıda (görsel yolu),75.89,-
+budget,Yapım bütçesi,sayısal,USD,öznitelik,0.0,94.07
+homepage,Resmî internet sitesi,metin,URL,öznitelik kaynağı: has_homepage,89.84,-
+imdb_id,IMDb film numarası,kimlik,-,kimlik (dışarıda),55.05,-
+original_language,Orijinal dil,kategorik,ISO 639-1 kodu,öznitelik,0.0,-
+original_title,Orijinal adı,metin,-,öznitelik kaynağı: original_title_len,0.0,-
+overview,Konu özeti,metin,-,öznitelik kaynağı: overview_word_count,23.65,-
+popularity,TMDB popülerlik skoru,sayısal,birimsiz,"dışarıda (vizyon sonrası, sızıntı)",0.0,-
+poster_path,Afiş görseli yolu,metin,-,dışarıda (görsel yolu),37.14,-
+tagline,Slogan,metin,-,"öznitelik kaynağı: tagline_len, has_tagline",86.03,-
+genres,Türler,kategorik (çok etiketli),virgülle ayrık,öznitelik,45.43,-
+production_companies,Yapım şirketleri,kategorik (çok etiketli),virgülle ayrık,öznitelik,58.44,-
+production_countries,Yapım ülkeleri,kategorik (çok etiketli),virgülle ayrık,öznitelik,50.14,-
+spoken_languages,Konuşulan diller,kategorik (çok etiketli),virgülle ayrık,öznitelik,48.15,-
+keywords,Anahtar kelimeler,metin (çok etiketli),virgülle ayrık,öznitelik kaynağı: keyword_count,76.01,-
