@@ -26,7 +26,6 @@ Aslıhan Erarslan (23040101020), Rabia Korkmaz (23040101035)
 **Yerel:** `pip install -r requirements.txt` çalıştırıp bu klasörde `jupyter notebook` açın.
 
 ## Dosyalar
-- `rapor.pdf`: proje raporu
+- `RabiaKorkmaz_23040101035_CineMetrics_FET445_ProjectReport.pdf`: proje raporu
 - `ortak.py`: iki notebook'un ortak kullandığı ayarlar, ön işleme ve değerlendirme fonksiyonları
-- `data/`: bölünmüş veri · `sonuclar/`: tablolar ve kaydedilen modeller · `grafikler/`: çıktılar
-
+- `data/`: bölünmüş veri · `sonuclar/`: tablolar ve JSON çıktıları (`.joblib` dosyaları 25 MB sınırı nedeniyle eklenmedi) · `grafikler/`: çıktılar
